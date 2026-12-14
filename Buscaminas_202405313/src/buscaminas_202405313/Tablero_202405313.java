@@ -45,12 +45,12 @@ public class Tablero_202405313 {
 
         System.out.print("   ");
         for (int c = 0; c < n; c++) {
-            System.out.print(c + " ");
+            System.out.print((c+1) + " ");
         }
         System.out.println();
 
         for (int f = 0; f < n; f++) {
-            System.out.print(f + "  ");
+            System.out.print((f+1)+ "  ");
             for (int c = 0; c < n; c++) {
                 System.out.print(vis[f][c] + " ");
             }
